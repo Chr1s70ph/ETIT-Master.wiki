@@ -29,9 +29,12 @@ To add multiple calendars, there is not much more to do. Simply copy your second
 }
 ```
 The bot automatically loops through each calendar in that group, so add as many as you like.
-NOTE: The bot downloads the calendar each time it starts, so do not add an excessive amount of calendars when your internet can not handle the traffic
+NOTE: The bot downloads the calendar each time it starts, so do not add an excessive amount of calendars when your internet can not handle the traffic.
 
 # How to format the calendar
+
+
+### How to add the lecture name and professor 
 
 In order for the bot to display your lecture reminders correctly, some boundaries have to be set.
 The name of the events should be: 
@@ -39,3 +42,10 @@ The name of the events should be:
 PROFESSOR_NAME - LECTURE_NAME
 ```
 NOTE: It is important, that the professors name and lecture name are separated by a `-`. 
+
+### How to add the lecture link
+
+A reminder without a direct link to that lecture would not be very helpful, would it?
+
+All you have to add is a link in the description of that event, and the bot automatically adds it into its reminder for easy acces.
+
