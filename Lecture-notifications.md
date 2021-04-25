@@ -1,6 +1,6 @@
 # Add a new Calendar
 
-Simply create a calendar on google or any other that lets you create calendars and save them in iCal format. To get the right results you have to format your entries correctly. 
+Simply create a calendar on google or any other platform that lets you create calendars and save them in iCal format. To get the right results you have to format your entries correctly. 
 
 Check [here](#how-to-format-the-calendar) to see how to use the correct formatting.
 Once the calendar is created, copy the private iCal address to that calendar. 
@@ -14,7 +14,7 @@ Now all that is left to do, is to add that link to your config.json
 ```json
 {
    "calendars": {
-      "YOUR_CALENDAR_NAME_HERE": "PATE_YOUR_LINK_HERE"
+      "YOUR_CALENDAR_NAME_HERE": "PASTE_YOUR_LINK_HERE"
    }
 }
 ```
